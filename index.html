@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shoe Store</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="header">
+        <nav>
+            <div class="logo">
+                <p><span class="d">DAN</span><span class="an">Trade</span></p>
+            </div>
+            <div class="nav-links">
+                <a href="#">Home</a>
+                <a href="#main">Product</a>
+                <a href="/shoesite/cart.html">Cart</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class="quick-links">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-heart"></i>
+                <i class="fa-solid fa-cart-shopping"></i>
+                <i class="fa-regular fa-user"></i>
+            </div>
+        </nav>
+        <div class="hero flex">
+            <div class="hero-text">
+                <h1>JoDan Footwears</h1>
+                <a href="#main"><i class="fa-solid fa-cart-shopping"></i> Shop Now</a>
+            </div>
+            <div class="hero-img">
+                <img src="/shoesite/Images/shoe3.png" alt="shoe3">
+            </div>
+            <span></span>
+        </div>
+    </header>
+
+
+    <main class="product-container" id="main">
+
+        <div class="product" data-id="1">
+            <a href="product.html?id=1">
+                <img src="Images/shoe1.png" alt="Adidas-Sneakers" />
+            </a>
+            <div class="details">
+                <h3><a href="product.html?id=1">Adidas Sneakers</a></h3>
+                <p>₦35,000</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="product" data-id="2">
+            <a href="product.html?id=2">
+                <img src="images/shoe2.png" alt="Nike Sneakers" />
+            </a>
+            <div class="details">
+                <h3><a href="product.html?id=2">Nike Sneakers</a></h3>
+                <p>₦42,500</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="product" data-id="3">
+            <a href="product.html?id=3">
+                <img src="images/shoe3.png" alt="Nike Airforce" />
+            </a>
+            <div class="details">
+                <h3><a href="product.html?id=3">Nike Airforce</a></h3>
+                <p>₦38,000</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="product" data-id="4">
+            <a href="product.html?id=4">
+                <img src="images/shoe4.png" alt="Air Jordan" />
+            </a>
+            <div class="details">
+                <h3><a href="product.html?id=4">Air Jordan</a></h3>
+                <p>₦48,000</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="product" data-id="5">
+            <a href="product.html?id=5">
+                <img src="images/shoe5.png" alt="Skate Shoe" />
+            </a>
+            <div class="details">
+                <h3><a href="product.html?id=5">Skate Shoe</a></h3>
+                <p>₦32,000</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="product" data-id="6">
+            <a href="product.html?id=6">
+                <img src="images/shoe6.png" alt="Nike Sneakers" />
+            </a>
+            <div class="details">
+                <h3><a href="product.html?id=6">Nike Sneakers</a></h3>
+                <p>₦42,500</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+    </main>
+    <!-- Toast Notification -->
+    <div id="toast"></div>
+
+    <footer>
+        <p>© 2025 ShoeStore. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://kit.fontawesome.com/02164bf396.js" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
